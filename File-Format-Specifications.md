@@ -8,7 +8,7 @@
 
 # MDS
 
-https://github.com/acqu/rtcw-wet-blender-model-tools/blob/master/docs/res/uml-file-mds.png
+![](https://github.com/acqu/rtcw-wet-blender-model-tools/blob/master/docs/res/uml-file-mds.png)
 
 # MDM
 
